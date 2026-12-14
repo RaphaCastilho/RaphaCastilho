@@ -24,7 +24,7 @@ Available now for remote QA roles.
   Comparei os dados do formulário com a resposta da API usando DevTools e Postman, registrei o defeito no Jira e validei a correção.  
   I used DevTools and Postman to trace a mismatch between a form and an API response, reported it in Jira, and retested the fix.
 - **[Teste E2E com Playwright / Playwright E2E test](https://github.com/RaphaCastilho/Portfolio_QA/blob/main/tests/e2e/portfolio-language-example.spec.js)**  
-  No meu portfólio, escrevi um teste em JavaScript que verifica se trocar o idioma para inglês seleciona o link do CV em inglês.  
+  O teste em JavaScript do meu portfólio verifica se a troca de idioma seleciona o link do CV em inglês.  
   A JavaScript test in my portfolio checks that switching to English selects the link to the English CV.
 
 ## 🧰 Tech & tooling
