@@ -10,13 +10,13 @@
 
 Atuo com testes funcionais, regressão e validação de APIs REST com Postman. Venho do suporte L4, onde investiguei incidentes em sistemas críticos e integrações. Essa experiência me ajuda a reproduzir falhas e registrar evidências que o time consegue usar na correção e no reteste.
 
-Disponibilidade imediata para vagas remotas CLT ou PJ.
+Disponível para começar em janeiro de 2027. Busco vagas remotas CLT ou PJ.
 
 ## About me
 
 I work on functional testing, regression testing, and REST API testing with Postman. My background in L4 support includes investigating incidents in critical systems and integrations. I bring that experience to QA when reproducing defects and documenting evidence for developers.
 
-Available now for remote QA roles.
+Available to start in January 2027. Open to remote QA roles.
 
 ## Projetos / Selected work
 
