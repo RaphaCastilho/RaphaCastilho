@@ -13,9 +13,8 @@ My previous background in **L4 support, critical systems, logs, incidents, ERP,
 POS, fiscal, retail, and integrations** helps me investigate issues, reproduce
 bugs, document evidence, and communicate clearly with development teams.
 
-- 🌐 Portfolio: **[raphacastilho.github.io/Portfolio](https://raphacastilho.github.io/Portfolio)**
-- 🧪 QA Sandbox: **[Portfolio/qa-sandbox.html](https://raphacastilho.github.io/Portfolio/qa-sandbox.html)** — controlled test target with login, filters, search, empty state, and mocked API responses
-- 📄 CV: **[PT-BR](https://raphacastilho.github.io/Portfolio/src/cv/DEV_Rapha_CV_PT.pdf)** · **[EN-US](https://raphacastilho.github.io/Portfolio/src/cv/DEV_Rapha_CV_EN.pdf)**
+- 🌐 Portfolio: **[raphacastilho.github.io/Portfolio_QA](https://raphacastilho.github.io/Portfolio_QA)**
+- 📄 CV: **[PT-BR](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_PT.pdf)** · **[EN-US](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_EN.pdf)**
 - 💼 Open to remote **QA Analyst, QA Tester, Functional QA, API QA, and Junior QA Automation** roles
 - 📫 castilho_raphael@hotmail.com · **[LinkedIn](https://www.linkedin.com/in/raphael-castilho/)**
 
@@ -33,8 +32,7 @@ bugs, document evidence, and communicate clearly with development teams.
 
 ### 📌 Selected work
 
-- **[Portfolio](https://github.com/RaphaCastilho/Portfolio)** — bilingual QA portfolio with CVs, public projects, QA positioning, and automated quality checks · [Live](https://raphacastilho.github.io/Portfolio)
-- **[QA Sandbox](https://github.com/RaphaCastilho/Portfolio/blob/main/qa-sandbox.html)** — personal project used as a real target for Playwright practice: login validation, filters, search, API mock states, responsiveness, and evidence summary · [Live](https://raphacastilho.github.io/Portfolio/qa-sandbox.html)
+- **[Portfolio](https://github.com/RaphaCastilho/Portfolio_QA)** — bilingual QA portfolio with CVs, public projects, QA positioning, and automated quality checks · [Live](https://raphacastilho.github.io/Portfolio_QA)
 
 ---
 
