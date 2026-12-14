@@ -1,24 +1,33 @@
-# Hi, I'm Raphael 👋
+# Raphael Castilho
 
-## QA Analyst | API Testing | Playwright Automation
+**Analista de QA / QA Analyst**
 
-I'm a QA Analyst focused on **functional testing, API Testing with Postman,
-regression, bug documentation, and E2E automation with Playwright**.
+[Portfólio / Portfolio](https://raphacastilho.github.io/Portfolio_QA/) · [CV em português](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_PT.pdf) · [CV in English](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_EN.pdf)
 
-PT-BR: Analista de QA com foco em **testes funcionais, API Testing,
-regressão e automação Playwright**, com disponibilidade imediata para vagas
-remotas CLT ou PJ.
+[LinkedIn](https://www.linkedin.com/in/raphael-castilho/) · [castilho_raphael@hotmail.com](mailto:castilho_raphael@hotmail.com)
 
-My previous background in **L4 support, critical systems, logs, incidents, ERP,
-POS, fiscal, retail, and integrations** helps me investigate issues, reproduce
-bugs, document evidence, and communicate clearly with development teams.
+## Sobre mim
 
-- 🌐 Portfolio: **[raphacastilho.github.io/Portfolio_QA](https://raphacastilho.github.io/Portfolio_QA)**
-- 📄 CV: **[PT-BR](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_PT.pdf)** · **[EN-US](https://raphacastilho.github.io/Portfolio_QA/src/cv/DEV_Rapha_CV_EN.pdf)**
-- 💼 Open to remote **QA Analyst, QA Tester, Functional QA, API QA, and Junior QA Automation** roles
-- 📫 castilho_raphael@hotmail.com · **[LinkedIn](https://www.linkedin.com/in/raphael-castilho/)**
+Atuo com testes funcionais, regressão e validação de APIs REST com Postman. Venho do suporte L4, onde investiguei incidentes em sistemas críticos e integrações. Essa experiência me ajuda a reproduzir falhas e registrar evidências que o time consegue usar na correção e no reteste.
 
-### 🧰 Tech & tooling
+Disponibilidade imediata para vagas remotas CLT ou PJ.
+
+## About me
+
+I work on functional testing, regression testing, and REST API testing with Postman. My background in L4 support includes investigating incidents in critical systems and integrations. I bring that experience to QA when reproducing defects and documenting evidence for developers.
+
+Available now for remote QA roles.
+
+## Projetos / Selected work
+
+- **[Investigação de um defeito em homologação / QA case study](https://raphacastilho.github.io/Portfolio_QA/#qa-case)**  
+  Comparei os dados do formulário com a resposta da API usando DevTools e Postman, registrei o defeito no Jira e validei a correção.  
+  I used DevTools and Postman to trace a mismatch between a form and an API response, reported it in Jira, and retested the fix.
+- **[Teste E2E com Playwright / Playwright E2E test](https://github.com/RaphaCastilho/Portfolio_QA/blob/main/tests/e2e/portfolio-language-example.spec.js)**  
+  No meu portfólio, escrevi um teste em JavaScript que verifica se trocar o idioma para inglês seleciona o link do CV em inglês.  
+  A JavaScript test in my portfolio checks that switching to English selects the link to the English CV.
+
+## 🧰 Tech & tooling
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
@@ -29,11 +38,3 @@ bugs, document evidence, and communicate clearly with development teams.
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-### 📌 Selected work
-
-- **[Portfolio](https://github.com/RaphaCastilho/Portfolio_QA)** — bilingual QA portfolio with CVs, public projects, QA positioning, and automated quality checks · [Live](https://raphacastilho.github.io/Portfolio_QA)
-
----
-
-> Quality starts with clear evidence: reproducible steps, expected and actual behavior, impact, and communication the team can act on.
