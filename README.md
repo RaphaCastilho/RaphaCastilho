@@ -8,21 +8,21 @@
 
 ## Sobre mim
 
-Atuo com testes funcionais, regressão e validação de APIs REST com Postman. Venho do suporte L4, onde investiguei incidentes em sistemas críticos e integrações. Essa experiência me ajuda a reproduzir falhas e registrar evidências que o time consegue usar na correção e no reteste.
+Atuo com testes funcionais, regressão e validação de APIs REST com Postman. Tenho base em Playwright e JavaScript para testes E2E. Venho do suporte L4, onde investiguei incidentes em sistemas críticos e integrações. Essa experiência me ajuda a reproduzir falhas e registrar evidências que o time consegue usar na correção e no reteste.
 
 Disponível para começar em janeiro de 2027. Busco vagas remotas CLT ou PJ.
 
 ## About me
 
-I work on functional testing, regression testing, and REST API testing with Postman. My background in L4 support includes investigating incidents in critical systems and integrations. I bring that experience to QA when reproducing defects and documenting evidence for developers.
+I work on functional testing, regression testing, and REST API testing with Postman. I have a working foundation in Playwright and JavaScript for end-to-end testing. My background in L4 support includes investigating incidents in critical systems and integrations. I bring that experience to QA when reproducing defects and documenting evidence for developers.
 
 Available to start in January 2027. Open to remote QA roles.
 
 ## Projetos / Selected work
 
 - **[Investigação de um defeito em homologação / QA case study](https://raphacastilho.github.io/Portfolio_QA/#qa-case)**  
-  Comparei os dados do formulário com a resposta da API usando DevTools e Postman, registrei o defeito no Jira e validei a correção.  
-  I used DevTools and Postman to trace a mismatch between a form and an API response, reported it in Jira, and retested the fix.
+  Comparei os dados do formulário com a resposta da API usando DevTools e Postman, registrei o defeito no Jira e bloqueei o card até a correção. No reteste, validei a correção.  
+  I used DevTools and Postman to trace a mismatch between a form and an API response, reported the defect in Jira, and blocked the ticket until the fix. On retest, I validated the fix.
 - **[Teste E2E com Playwright / Playwright E2E test](https://github.com/RaphaCastilho/Portfolio_QA/blob/main/tests/e2e/portfolio-language-example.spec.js)**  
   O teste em JavaScript do meu portfólio verifica se a troca de idioma seleciona o link do CV em inglês.  
   A JavaScript test in my portfolio checks that switching to English selects the link to the English CV.
